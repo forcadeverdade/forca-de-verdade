@@ -8,13 +8,14 @@
 <meta property="og:title" content="Força de Verdade em 4 Semanas">
 <meta property="og:description" content="Treino de força pro homem que trabalha pesado. 30 minutos, versão de 20 pro dia apertado. R$29,90, garantia de 7 dias.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://synthesiseshared30ij0w.blob.core.windows.net/public-assets/ebook-covers/cover-ebook-85208eb6-a245-46d9-8a9b-9717c763a6cd-bd1d36de-9d51-4c25-93ff-1064e64a68ec.png">
+<meta property="og:image" content="https://joojbb.github.io/forca-de-verdade/img/capa.jpg">
 <meta property="og:url" content="https://joojbb.github.io/forca-de-verdade/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%23ffc21a'/%3E%3Cpath d='M8 26h24M12 20h16M10 26v-6h20v6' stroke='%2316324f' stroke-width='4' fill='none'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/barlow-condensed-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/capa.webp" as="image" fetchpriority="high">
 <style>
+@font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/barlow-condensed-latin-700-normal.woff2) format('woff2')}@font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:800;font-display:swap;src:url(fonts/barlow-condensed-latin-800-normal.woff2) format('woff2')}@font-face{font-family:'Barlow';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/barlow-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Barlow';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/barlow-latin-600-normal.woff2) format('woff2')}@font-face{font-family:'Barlow';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/barlow-latin-700-normal.woff2) format('woff2')}
 /* VOICE: de peão pra peão; direto, honesto, sem promessa de shape nem timer falso
    IDEA: a placa de obra e a ficha na prancheta: o treino tratado como um serviço planejado
    PICTURE: capacete sobre a bancada, prancheta com Treino A e B, cronômetro 30:00, mochila como peso
@@ -98,7 +99,7 @@ p{margin:0}
     <div class="stage" id="stage" role="img" aria-label="Capa do eBook Força de Verdade em 4 Semanas em 3D: trabalhador da construção sentado no fim do turno segurando o capacete">
       <div class="glow" aria-hidden="true"></div>
       <div class="book" id="book">
-        <div class="face front"><img src="https://synthesiseshared30ij0w.blob.core.windows.net/public-assets/ebook-covers/cover-ebook-85208eb6-a245-46d9-8a9b-9717c763a6cd-bd1d36de-9d51-4c25-93ff-1064e64a68ec.png" alt="" width="600" height="860"><div class="ttl"><b>FORÇA DE VERDADE</b><span>EM 4 SEMANAS</span></div></div>
+        <div class="face front"><img src="img/capa.webp" alt="" width="640" height="960" fetchpriority="high" decoding="async"><div class="ttl"><b>FORÇA DE VERDADE</b><span>EM 4 SEMANAS</span></div></div>
         <div class="face spine"><span>FORÇA DE VERDADE</span></div>
         <div class="face pages"></div>
         <div class="face back"></div>
@@ -221,10 +222,10 @@ p{margin:0}
       <div class="nav"><button type="button" id="prev" aria-label="Anterior">‹</button><button type="button" id="next" aria-label="Próxima">›</button></div>
     </div>
     <div class="rail" id="rail" tabindex="0" aria-label="Imagens do guia">
-      <figure><img src="https://synthesiseshared30ij0w.blob.core.windows.net/public-assets/ebook-covers/cover-ebook-85208eb6-a245-46d9-8a9b-9717c763a6cd-bd1d36de-9d51-4c25-93ff-1064e64a68ec.png" alt="Capa do guia: trabalhador da construção no fim do turno" loading="lazy" width="600" height="630"><figcaption>A capa<span>Feito pra quem pega no pesado</span></figcaption></figure>
-      <figure><img src="https://synthesiseshared30ij0w.blob.core.windows.net/public-assets/ebook-covers/ebook-inline-chapter-2-0-1796623526694.png" alt="Espaço simples de treino em casa com chão livre e halteres" loading="lazy" width="600" height="630"><figcaption>Tarefa 2<span>Um lugar simples pra treinar em casa</span></figcaption></figure>
-      <figure><img src="https://synthesiseshared30ij0w.blob.core.windows.net/public-assets/ebook-covers/ebook-inline-chapter-5-0-1796623552042.png" alt="Fichas dos treinos A e B ao lado de folhas para a versão curta" loading="lazy" width="600" height="630"><figcaption>Tarefa 5<span>Fichas A e B e a versão de 20 minutos</span></figcaption></figure>
-      <figure><img src="https://synthesiseshared30ij0w.blob.core.windows.net/public-assets/ebook-covers/ebook-inline-chapter-7-0-1796623590991.png" alt="Prato com arroz, feijão, frango e ovo" loading="lazy" width="600" height="630"><figcaption>Tarefa 7<span>Arroz, feijão, frango e ovo</span></figcaption></figure>
+      <figure><img src="img/capa.webp" alt="Capa do guia: trabalhador da construção no fim do turno" loading="lazy" decoding="async" width="560" height="560"><figcaption>A capa<span>Feito pra quem pega no pesado</span></figcaption></figure>
+      <figure><img src="img/tarefa2.webp" alt="Espaço simples de treino em casa com chão livre e halteres" loading="lazy" decoding="async" width="560" height="560"><figcaption>Tarefa 2<span>Um lugar simples pra treinar em casa</span></figcaption></figure>
+      <figure><img src="img/tarefa5.webp" alt="Fichas dos treinos A e B ao lado de folhas para a versão curta" loading="lazy" decoding="async" width="560" height="560"><figcaption>Tarefa 5<span>Fichas A e B e a versão de 20 minutos</span></figcaption></figure>
+      <figure><img src="img/tarefa7.webp" alt="Prato com arroz, feijão, frango e ovo" loading="lazy" decoding="async" width="560" height="560"><figcaption>Tarefa 7<span>Arroz, feijão, frango e ovo</span></figcaption></figure>
     </div>
   </div>
 </section>
