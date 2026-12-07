@@ -203,6 +203,40 @@ p{margin:0}
 </section>
 
 <style>
+.bump{background:var(--bg)}
+.bump .wrap{display:grid;grid-template-columns:minmax(0,0.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px);align-items:center}
+.bump .pics{position:relative;max-width:380px;margin:0 auto;width:100%}
+.bump .pics img{display:block;width:100%;height:auto;border-radius:12px}
+.bump .pics .c{width:62%;position:relative;z-index:1;box-shadow:0 20px 40px -20px #16324fb0;transform:rotate(-3deg)}
+.bump .pics .p{position:absolute;right:0;bottom:-18px;width:58%;border:6px solid var(--card);transform:rotate(4deg)}
+.tagx{display:inline-block;background:var(--y);color:#16324f;font-weight:700;font-size:14px;padding:4px 10px;border-radius:6px;margin-bottom:12px}
+.bump ul{margin:18px 0 0;padding-left:20px;display:grid;gap:8px}
+.bump .how{margin-top:20px;padding:16px 18px;border-radius:12px;border:2px dashed #16324f;background:var(--card)}
+.bump .how b{font:800 26px "Barlow Condensed",sans-serif}
+@media(max-width:860px){.bump .wrap{grid-template-columns:1fr}.bump .pics{max-width:300px;margin-bottom:24px}}
+</style>
+<section class="band bump" id="marmita">
+  <div class="wrap">
+    <div class="pics">
+      <img class="c" src="img/marmita-capa.webp" alt="Capa do guia Marmita de Verdade" width="480" height="720" loading="lazy" decoding="async">
+      <img class="p" src="img/marmita-potes.webp" alt="Cinco marmitas prontas com arroz, feijão, proteína e legumes" width="560" height="560" loading="lazy" decoding="async">
+    </div>
+    <div>
+      <span class="tagx">Opcional, no checkout</span>
+      <h2>Leve junto: Marmita de Verdade</h2>
+      <p class="lead">O treino é metade. A outra metade é chegar na obra com comida boa e barata. Esse guia resolve a marmita da semana inteira num domingo.</p>
+      <ul>
+        <li>Cardápio de 4 semanas com arroz, feijão, proteína, legume e fruta</li>
+        <li>Lista de compras da semana com quantidades pra 5 marmitas</li>
+        <li>Roteiro de domingo com as panelas andando juntas</li>
+        <li>Troca quando o frango subir: ovo, sardinha ou carne moída</li>
+        <li>Como guardar, levar na bolsa térmica e reaquecer com segurança</li>
+      </ul>
+      <div class="how"><b>+ R$14,90</b><p>É só marcar a caixinha "Marmita de Verdade" na hora de pagar o Força de Verdade. Os dois juntos saem por R$44,80. Baseado no Guia Alimentar do Ministério da Saúde. Não é dieta nem plano alimentar personalizado.</p></div>
+    </div>
+  </div>
+</section>
+<style>
 .peek{background:#0f2236;color:#e8eef5}
 .peek h2{color:#fff}
 .peek .lead{color:#c6d3e1}
@@ -318,7 +352,7 @@ p{margin:0}
 <div class="tape" aria-hidden="true"></div>
 <section class="band end" id="comprar">
   <h2>Seu próximo turno pode terminar com treino</h2>
-  <p>Guia em PDF, treinos A e B, versão de 20 minutos e checklist de 4 semanas. R$29,90, pagamento único, garantia de 7 dias.</p>
+  <p>Guia em PDF, treinos A e B, versão de 20 minutos e checklist de 4 semanas. R$29,90, pagamento único, garantia de 7 dias. No checkout, você pode incluir a Marmita de Verdade por mais R$14,90.</p>
   <a class="btn" href="https://pay.kiwify.com.br/q77JOcn">Quero começar meu treino</a>
 </section>
 <footer class="foot">Força de Verdade. Baseado no Guia de Atividade Física para a População Brasileira (Ministério da Saúde, 2021), no Guia Alimentar para a População Brasileira (2014) e nas diretrizes da OMS (2020).</footer>
@@ -359,6 +393,7 @@ p{margin:0}
     ['Preciso pagar academia ou comprar equipamento?','Não é condição. O guia ajuda a montar opções pra casa ou pra academia com o que você já tem.'],
     ['E se eu não tiver 30 minutos num dia?','Tem a versão de 20 minutos e o semáforo do turno pra escolher entre treino completo, curto ou pausa.'],
     ['O guia promete que vou ficar mais forte em 4 semanas?','Não tem promessa de resultado. É um plano de 4 semanas com checklist pra você registrar e ajustar. Os resultados variam.'],
+    ['O que é a Marmita de Verdade?','Um guia extra e opcional que aparece no checkout por R$14,90: 4 semanas de marmita barata pra obra, com lista de compras e preparo de domingo. Você marca a caixinha se quiser.'],
     ['E se não servir pra mim?','Você tem 7 dias pra pedir o reembolso pela Kiwify e recebe 100% de volta.']
   ];
   document.getElementById('qa').innerHTML=qa.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
